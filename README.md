@@ -25,9 +25,9 @@
 
 ## 🖼️ 演示
 
-![演示截图](https://raw.githubusercontent.com/<YOUR_USERNAME>/cat-cradle-checker/main/docs/demo.png)
+![演示截图](https://raw.githubusercontent.com/TmxjTmxj/cat-cradle-checker/main/docs/demo.png)
 
-<!-- 替换上方链接：将 docs/demo.png 截图放入仓库后即可正常显示 -->
+<!-- 将应用运行截图保存为 docs/demo.png 后即可正常显示 -->
 
 ## 🚀 快速开始
 
