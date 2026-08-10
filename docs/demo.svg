@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#101418"/>
+  <text x="640" y="330" font-family="system-ui, sans-serif" font-size="44" fill="#8b98a5" text-anchor="middle">📷 演示截图占位</text>
+  <text x="640" y="390" font-family="system-ui, sans-serif" font-size="22" fill="#4d5863" text-anchor="middle">在此放一张应用运行截图（双手 + 花绳连接），命名为 docs/demo.png</text>
+</svg>
